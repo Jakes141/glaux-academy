@@ -190,6 +190,14 @@ h3{font-weight:600!important}
 .pgh{border-left:4px solid #FF8A1F;padding-left:12px;margin-bottom:6px}.pgh small{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ot)}.pgh h2{font-size:18px!important;margin-top:2px}
 .pgs{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 4px;padding:8px 12px;background:var(--sel);border-radius:6px}.pgs h3{font-size:12px!important;font-weight:700!important;letter-spacing:.1em;text-transform:uppercase;color:var(--skyd)}.pgs span{font-size:13px;font-weight:700;color:var(--skyd);font-variant-numeric:tabular-nums}
 .pgp .prow{padding:10px 0 10px 12px}.pgp .prow>span:first-child{font-weight:600}.pgp .prow .prog{font-size:12.5px}
+.tour{position:fixed;inset:0;z-index:30;background:#000b;display:grid;place-items:center;padding:16px}
+.tbox{width:min(420px,100%);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 0 16px;box-shadow:0 20px 60px #0008}
+.ttrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.ttrack::-webkit-scrollbar{display:none}
+.tcard{flex:0 0 100%;scroll-snap-align:center;padding:0 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.tico{width:72px;height:72px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center;color:#FF8A1F;margin-bottom:6px}.tico svg{width:38px!important;height:auto!important}
+.tcard small{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ot)}.tcard h2{font-size:22px!important}.tcard p{margin:0;color:var(--mute);line-height:1.5;min-height:4.5em}
+.tdots{display:flex;justify-content:center;gap:6px;margin:16px 0 12px}.tdots i{width:7px;height:7px;border-radius:4px;background:var(--line);transition:width .2s}.tdots i.on{width:20px;background:#FF8A1F}
+.tbtns{display:flex;justify-content:space-between;align-items:center;padding:0 20px}.tbtns .btn{min-width:110px}
 </style>
 </head>
 <body>
@@ -2780,6 +2788,7 @@ function pProgress(o){return `<h1 style="margin-top:6px">Progress</h1>
   <section class="panel"><div class="row" style="justify-content:space-between"><div><div class="big">${o}%</div><p class="prog" style="margin:0">${TOPICS.filter(t=>stat(t).m>=75).length} of ${TOPICS.length} topics secure · ${TOPICS.filter(t=>stat(t).started).length} started</p></div>${CONFIG.teacherForm?`<button class="btn lime" id="send">Send my progress to my teacher</button>`:""}</div></section>
   ${trophyHTML()}
   ${PAPERS.map(x=>`<section class="panel pgp"><div class="pgh"><small>${x.n}</small><h2>${esc(x.t)}</h2></div>${[...new Set(TOPICS.filter(t=>t.p===x.p).map(t=>t.s))].map(sn=>{const ts=TOPICS.filter(t=>t.s===sn),av=Math.round(ts.reduce((a,t)=>a+stat(t).m,0)/ts.length);return `<div class="pgs"><h3>${esc(sn)}</h3><span>${av}%</span></div>${ts.map(t=>{const st=stat(t),[l,c]=band(st);return `<button class="prow" data-t="${t.id}"><span>${esc(t.t)}</span><span class="prog">${st.started?`Cards ${st.ck}% · Quiz ${st.qk}% · Exam ${st.ek}%`:"Not started yet"}</span>${st.started?`<span class="pill" style="color:${c};border:1px solid ${c}">${l}</span>`:""}</button>`}).join("")}`}).join("")}</section>`).join("")}
+  <section class="panel"><h2>How to use Glaux</h2><p class="tip" style="margin:0 0 10px">A quick tour of the tabs and what each one does.</p><button class="btn sm" id="tourBtn" type="button">Show the tour again</button></section>
   <section class="panel"><h2>Game features</h2><label class="tg"><input type="checkbox" id="gon" ${G().off?"":"checked"}> Show XP, levels, medals and challenges</label><p class="tip" style="margin:0">Turn this off if you'd rather just revise. Your XP still counts in the background.</p></section>
   <section class="panel"><h2>Keep your progress safe</h2><p>Progress is stored in this browser only. Back it up to move it to another device or keep it safe.</p>
   <div class="row"><button class="btn" id="bkp">Back up or restore progress</button><button class="back" id="reset" style="font-size:13px">Reset my progress</button></div></section>
@@ -2795,7 +2804,7 @@ function bindPage(o){
   if($("#opA")){$("#opA").onclick=()=>{app.querySelectorAll("details.sec").forEach(d=>d.open=true);saveOpen()};
   $("#clA").onclick=()=>{app.querySelectorAll("details.sec").forEach(d=>d.open=false);saveOpen()}}
   app.querySelectorAll("[data-ch]").forEach(b=>b.onclick=()=>runChal(b.dataset.ch));
-  if($("#gon"))$("#gon").onchange=e=>{G().off=e.target.checked?0:1;save();render()};
+  if($("#tourBtn"))$("#tourBtn").onclick=tour;if($("#gon"))$("#gon").onchange=e=>{G().off=e.target.checked?0:1;save();render()};
   if($("#bkp"))$("#bkp").onclick=backupBox;if($("#bk2"))$("#bk2").onclick=backupBox;
   if($("#reset"))$("#reset").onclick=()=>confirmBox("Reset all your progress on this device?",()=>{P={c:{},q:{},e:{},last:{},mk:{},rf:[],g:gDef()};save();render()});
   if($("#send"))$("#send").onclick=()=>sendTeacher("All topics",o+"%",TOPICS.filter(t=>stat(t).started).map(t=>t.t+": "+stat(t).m+"%").join("; "));
@@ -3013,7 +3022,27 @@ function confirmBox(msg,yes){const d=document.createElement("div");d.style.cssTe
   d.innerHTML=`<div class="panel" style="max-width:380px"><p style="margin-top:0">${esc(msg)}</p><div class="row"><button class="btn" id="cy">Yes, reset</button><button class="btn ghost" id="cn">Cancel</button></div></div>`;
   document.body.appendChild(d);d.querySelector("#cy").onclick=()=>{d.remove();yes()};d.querySelector("#cn").onclick=()=>d.remove()}
 
+
+function tour(){if(document.getElementById("tour"))return;
+  const ic=k=>`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[k]}</svg>`;
+  const logo=(document.querySelector(".brand svg")||{}).outerHTML||"";
+  const C=[{i:logo,k:"Welcome",t:"Welcome to Glaux",p:"A level PE revision in short sessions. Here's a 30-second tour of how it works."},
+   {i:ic("topics"),k:"Topics tab",t:"Revise any topic",p:"Pick a topic for flashcards, a 10-question quiz or exam questions. Mark your own 8 and 15 markers against the mark scheme."},
+   {i:ic("practice"),k:"Practice tab",t:"Test yourself",p:"Take on Sudden death and Beat the clock, or mix questions from across the course, starting with your weakest topics."},
+   {i:ic("mocks"),k:"My mocks tab",t:"Use your mock results",p:"Done a past paper? Enter your marks for each question and Glaux tells you which topics to revise next."},
+   {i:ic("progress"),k:"Progress tab",t:"Track your progress",p:"Earn XP, medals and athlete levels. Three sessions a week builds a streak. Progress saves on this device, so back it up from Progress."}];
+  const d=document.createElement("div");d.id="tour";d.className="tour";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","How to use Glaux");
+  d.innerHTML=`<div class="tbox"><div class="ttrack">${C.map(c=>`<section class="tcard"><div class="tico">${c.i}</div><small>${c.k}</small><h2>${c.t}</h2><p>${c.p}</p></section>`).join("")}</div><div class="tdots">${C.map(()=>"<i></i>").join("")}</div><div class="tbtns"><button class="back" id="tSkip" type="button">Skip</button><button class="btn" id="tNext" type="button">Next</button></div></div>`;
+  document.body.appendChild(d);
+  const tr=d.querySelector(".ttrack"),dots=[...d.querySelectorAll(".tdots i")],nx=d.querySelector("#tNext");let i=0;
+  const upd=()=>{i=Math.round(tr.scrollLeft/tr.clientWidth);dots.forEach((x,j)=>x.classList.toggle("on",j===i));nx.textContent=i===C.length-1?"Let's go":"Next"};
+  const close=()=>{try{localStorage.setItem(KEY+"-tour","1")}catch(e){}removeEventListener("keydown",kd);d.remove()};
+  const go=n=>tr.scrollTo({left:n*tr.clientWidth,behavior:"smooth"});
+  const kd=e=>{if(e.key==="Escape")close();if(e.key==="ArrowRight")go(Math.min(i+1,C.length-1));if(e.key==="ArrowLeft")go(Math.max(i-1,0))};
+  tr.addEventListener("scroll",upd,{passive:true});addEventListener("keydown",kd);
+  nx.onclick=()=>i===C.length-1?close():go(i+1);d.querySelector("#tSkip").onclick=close;upd()}
 addEventListener("hashchange",route);route();
+try{if(!localStorage.getItem(KEY+"-tour"))setTimeout(tour,500)}catch(e){}
 }
 </script>
 </body>
