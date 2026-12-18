@@ -14,6 +14,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&text=0123456789&display=swap" rel="stylesheet">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("rev-aqa-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}
 function toggleTheme(){const r=document.documentElement,t=r.dataset.theme==="light"?"dark":"light";r.dataset.theme=t;try{localStorage.setItem("rev-aqa-theme",t)}catch(e){}}</script>
+<script>window.goatcounter={no_onload:true};if(/(^|\.)glaux-academy\.co\.uk$/.test(location.hostname)){const g=document.createElement("script");g.async=true;g.dataset.goatcounter="https://glaux.goatcounter.com/count";g.src="https://gc.zgo.at/count.js";g.onload=()=>gcHit();document.head.appendChild(g)}
+function gcHit(){try{if(window.goatcounter&&goatcounter.count){const h=decodeURIComponent(location.hash.slice(1))||"home";goatcounter.count({path:"/revision/"+h,title:h})}}catch(e){}}
+function gcEvent(n){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:n,title:n,event:true})}catch(e){}}</script>
 <style>
 /* VOICE: encouraging coach, short and direct, built for phones on the bus.
    IDEA: a training log: each topic is a session, the progress bars are your training load.
@@ -2645,7 +2648,7 @@ function badge(id){const g=G();if(g.bd[id])return;g.bd[id]=Date.now();const b=BA
 // streak = weeks in a row with 3+ sessions; this week counts once it's hit; one missed (rest) week allowed per term
 function streak(){const g=G(),now=monday(new Date()),met=d=>(g.wk[dkey(d)]||0)>=3;let s=met(now)?1:0,miss=0;const rest={},d=new Date(now);
   for(let k=0;k<260;k++){d.setDate(d.getDate()-7);if(met(d)){s++;miss=0}else{const t=termOf(d);if(rest[t]||miss)break;rest[t]=1;miss=1}}return s}
-function session(secs){const g=G(),now=new Date(),d=dkey(now),w=wkey(now);
+function session(secs){gcEvent("study-session");const g=G(),now=new Date(),d=dkey(now),w=wkey(now);
   if(g.last&&now-g.last>14*864e5)g.cb=w;
   g.last=+now;g.dy[d]=(g.dy[d]||0)+1;g.wk[w]=(g.wk[w]||0)+1;
   badge("first");if(g.dy[d]>=2)badge("double");const h=now.getHours();if(h<8||h>=21)badge("owl");
@@ -2752,7 +2755,7 @@ const PAGES=[["home","Home"],["topics","Topics"],["practice","Practice"],["mocks
 let PAGE="home";
 function navBar(){let n=$("#tabbar");if(!n){n=document.createElement("nav");n.id="tabbar";n.className="tabbar";n.setAttribute("aria-label","Pages");$(".top").after(n)}
   n.innerHTML=PAGES.map(([k,l])=>`<a href="#${k}" ${k===PAGE?'aria-current="page"':""}>${ico(k)}${l}</a>`).join("")}
-function route(){const h=decodeURIComponent(location.hash.slice(1));
+function route(){const h=decodeURIComponent(location.hash.slice(1));gcHit();
   if(h.startsWith("topic/")&&byId[h.slice(6)]){topic(h.slice(6));return}
   PAGE=PAGES.some(x=>x[0]===h)?h:"home";render()}
 function go(k){if(location.hash==="#"+k)route();else location.hash=k}
@@ -2796,7 +2799,7 @@ function pProgress(o){return `<h1 style="margin-top:6px">Progress</h1>
   <section class="panel"><h2>Game features</h2><label class="tg"><input type="checkbox" id="gon" ${G().off?"":"checked"}> Show XP, levels, medals and challenges</label><p class="tip" style="margin:0">Turn this off if you'd rather just revise. Your XP still counts in the background.</p></section>
   <section class="panel"><h2>Keep your progress safe</h2><p>Progress is stored in this browser only. Back it up to move it to another device or keep it safe.</p>
   <div class="row"><button class="btn" id="bkp">Back up or restore progress</button><button class="back" id="reset" style="font-size:13px">Reset my progress</button></div></section>
-  <p class="note">Glaux is an independent revision tool. It is not made or endorsed by AQA. All questions are original practice questions. Your progress stays on this device and is not sent anywhere.</p>`}
+  <p class="note">Glaux is an independent revision tool. It is not made or endorsed by AQA. All questions are original practice questions. Your progress stays on this device. Visits are counted anonymously, with no cookies and no personal data.</p>`}
 function bindPage(o){
   if($("#mxGo"))$("#mxGo").onclick=()=>{const sc=$("#mxScope").value,md=$("#mxMode").value;
     const pool=sc==="weak"?[...TOPICS].sort((a,b)=>weight(b)-weight(a)).slice(0,5):TOPICS.filter(t=>sc==="all"||(sc==="p1"&&t.p===1)||(sc==="p2"&&t.p===2)||sc==="s:"+t.s);
