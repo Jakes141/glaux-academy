@@ -538,7 +538,6 @@ function examList(t,pane){
 function exam(item,title,pane,timed){
   pane=pane||shell(title);const {t,i}=item,e=t.e[i],ext=e.m>=8,lim=Math.round(e.m*1.15)*60,t0=Date.now();let used=0,tm;
   pane.innerHTML=`<div class="panel"><p class="prog">${esc(t.t)} · ${e.m} marks${ext?" · extended answer":""}</p><div class="q">${esc(e.q)}</div>
-  ${aoLine(e)}
   ${ext?howTo(e.m):""}
   <textarea id="ans" placeholder="Write your answer here. Aim for about ${ext?e.m*30:e.m*25} words."></textarea>
   <div class="row" style="margin-top:10px;justify-content:space-between"><button class="btn" id="rev">${timed?"I've finished":"Show the mark scheme"}</button>${timed?`<span class="timer" id="tmr" role="timer" aria-label="Time left">${Math.floor(lim/60)}:00</span>`:""}</div><div id="ms"></div></div>`;
