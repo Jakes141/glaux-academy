@@ -215,6 +215,7 @@ h3{font-weight:600!important}
 .tdots{display:flex;justify-content:center;gap:6px;margin:16px 0 12px}.tdots i{width:7px;height:7px;border-radius:4px;background:var(--line);transition:width .2s}.tdots i.on{width:20px;background:#FF8A1F}
 .tbtns{display:flex;justify-content:space-between;align-items:center;padding:0 20px}.tbtns .btn{min-width:110px}
 .rptw{margin-top:10px;text-align:right}.rpt{background:none;border:0;color:var(--mute);font-size:12.5px;text-decoration:underline;padding:6px 0;min-height:32px;cursor:pointer}.rptd{font-size:12.5px;color:var(--green)}
+.xps{display:grid;gap:10px}.xph{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}.xph small{display:block;color:var(--mute);font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}.xlv{font-size:28px;font-weight:700;color:var(--ot,#FF8A1F);line-height:1.1}.xxp{text-align:right}.xxp b{font-size:34px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}.xxp span{font-size:16px;font-weight:600;color:var(--mute);margin-left:4px}.xsub{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute)}.xsub b{color:var(--ink)}.xps details summary{cursor:pointer;font-weight:600;color:var(--skyd);min-height:40px;display:flex;align-items:center;gap:6px;list-style:none}.xps summary::-webkit-details-marker{display:none}.xps summary:after{content:"›";font-size:20px;transition:transform .2s}.xps details[open] summary:after{transform:rotate(90deg)}.xps .bar{height:10px}
 </style>
 </head>
 <body>
@@ -338,7 +339,6 @@ function chalHTML(){const g=G();if(g.off)return "";const {c,s}=wcNow();
   ${T("te","Timed exam","An 8 or 15 marker against the clock, about a minute a mark.","Finished in time: "+g.pb.te,"Start timed exam","lime")}</div>`}
 function trophyHTML(){const g=G();if(g.off)return "";const {L}=lvBar(),nb=Object.keys(g.bd).length,mv=Object.values(g.md);
   return `<section class="panel"><h2>Trophy cabinet</h2><div class="tc">
-  <div><h3>Athlete levels</h3><ol class="ladder">${LEVELS.map(([n,x],k)=>`<li class="${k===L?"on":k<L?"done":""}"><span>${k+1}. ${n}</span><span>${x.toLocaleString()} XP</span></li>`).join("")}</ol><p class="prog" style="margin:0">${g.xp.toLocaleString()} XP · ${streak()}-week streak</p></div>
   <div><h3>Topic medals</h3><div class="mdl">${[3,2,1].map(k=>`<div>${medalSvg(k)}<b>${mv.filter(v=>v===k).length}</b><small>${MED[k]}</small></div>`).join("")}</div><p class="prog">A topic's score earns bronze at 50%, silver at 75% and gold at 90%.</p></div></div>
   <h3 style="margin-top:16px">Badges · ${nb} of ${BADGES.length}</h3>${[...new Set(BADGES.map(b=>b[3]))].map(gn=>`<span class="bgh">${gn}</span><div class="bdg">${BADGES.filter(b=>b[3]===gn).map(b=>`<div class="bd ${g.bd[b[0]]?"on":""}">${hexSvg(!!g.bd[b[0]],26)}<div><b>${esc(b[1])}</b><small>${esc(b[2])}</small></div></div>`).join("")}</div>`).join("")}</section>`}
 function runChal(id){if(id==="sd")return suddenDeath();if(id==="clk")return beatClock();if(id==="te")return exam(mixE(TOPICS,true),"Timed exam",null,true);
@@ -436,8 +436,14 @@ function pPractice(){return `<h1 style="margin-top:6px">Practice</h1>${chalHTML(
       <div style="align-self:end"><button class="btn" id="mxGo" style="width:100%">Start</button></div>
     </div></section>`}
 function pMocks(){return `<h1 style="margin-top:6px">My mocks</h1>${mocksPanel()}${strandPanel()||`<section class="panel"><h2>My extended answers</h2><p class="prog" style="margin:4px 0 0">Mark yourself on an 8 or 15 marker (in a topic, in Practice or on a mock) and your five-strand tracker will appear here.</p></section>`}`}
+function xpSec(){const g=G();if(g.off)return "";const {L,nx,pc}=lvBar(),st=streak();
+ return `<section class="panel xps"><h2>Athlete level</h2><div class="xph"><div><small>Level ${L+1} of 7</small><div class="xlv">${LEVELS[L][0]}</div></div><div class="xxp"><b>${g.xp.toLocaleString()}</b><span>XP</span></div></div>
+ <div class="bar"><i style="width:${pc}%;background:#FF8A1F"></i></div>
+ <div class="xsub"><span>${nx?`<b>${(nx[1]-g.xp).toLocaleString()} XP</b> to ${nx[0]}`:"Top level reached"}</span><span>${st?`<b>${st}-week</b> streak`:"No streak yet"}</span></div>
+ <details><summary>See all levels</summary><ol class="ladder">${LEVELS.map(([n,x],k)=>`<li class="${k===L?"on":k<L?"done":""}"><span>${k+1}. ${n}</span><span>${x.toLocaleString()} XP</span></li>`).join("")}</ol></details></section>`}
 function pProgress(o){return `<h1 style="margin-top:6px">Progress</h1>
   <section class="panel"><div class="row" style="justify-content:space-between"><div><div class="big">${o}%</div><p class="prog" style="margin:0">${TOPICS.filter(t=>stat(t).m>=75).length} of ${TOPICS.length} topics secure · ${TOPICS.filter(t=>stat(t).started).length} started</p></div>${CONFIG.teacherForm?`<button class="btn lime" id="send">Send my progress to my teacher</button>`:""}</div></section>
+  ${xpSec()}
   ${trophyHTML()}
   ${PAPERS.map(x=>`<section class="panel pgp"><div class="pgh"><small>${x.n}</small><h2>${esc(x.t)}</h2></div>${[...new Set(TOPICS.filter(t=>t.p===x.p).map(t=>t.s))].map(sn=>{const ts=TOPICS.filter(t=>t.s===sn),av=Math.round(ts.reduce((a,t)=>a+stat(t).m,0)/ts.length);return `<div class="pgs"><h3>${esc(sn)}</h3><span>${av}%</span></div>${ts.map(t=>{const st=stat(t),[l,c]=band(st);return `<button class="prow" data-t="${t.id}"><span>${esc(t.t)}</span><span class="prog">${st.started?`Cards ${st.ck}% · Quiz ${st.qk}% · Exam ${st.ek}%`:"Not started yet"}</span>${st.started?`<span class="pill" style="color:${c};border:1px solid ${c}">${l}</span>`:""}</button>`}).join("")}`}).join("")}</section>`).join("")}
   <section class="panel"><h2>How to use Glaux</h2><p class="tip" style="margin:0 0 10px">A quick tour of the tabs and what each one does.</p><button class="btn sm" id="tourBtn" type="button">Show the tour again</button></section>
