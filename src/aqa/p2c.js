@@ -46,7 +46,7 @@ c:[
 ["Cognitive dissonance","Changing an attitude by creating psychological discomfort / conflict in one or more components of the triadic model, so the person changes to remove the conflict"],
 ["Persuasive communication","Changing attitudes through a persuader (high status, credible), a message (clear, balanced, accurate), a recipient (willing to change) and the situation (supportive)"],
 ["Prejudice","A negative attitude, often unfounded, formed before full knowledge or experience"],
-["CAB", "Memory tool for the triadic model: Cognitive (belief), Affective (feelings), Behavioural (actions)"],
+["Triadic model of attitudes","Cognitive (beliefs), Affective (feelings), Behavioural (actions). Memory aid: CAB."],
 ["How negative attitudes form", "Bad experiences, negative role models, injury, no reinforcement or poor coaching"],
 ["Changing attitudes through cognitive dissonance", "Give new information, make the activity fun and varied, use rewards as reinforcement, bring in a specialist or role model"],
 ["Persuasive communication: key points", "The message must be relevant, clear and understandable, delivered by someone of high status at the right time"]
@@ -55,7 +55,7 @@ q:[
 ["Which component of the triadic model is about feelings?","Affective","Cognitive","Behavioural","Emotional dissonance","Affective = emotions."],
 ["Changing an attitude by creating inner conflict is…","Cognitive dissonance","Persuasive communication","Social learning","Reinforcement","Dissonance creates discomfort that leads to change."],
 ["In persuasive communication, the persuader should be…","High status and credible","Unknown to the recipient","The same age as the recipient","Critical","Credibility makes the message more convincing."],
-["CAB stands for…", "Cognitive, affective, behavioural", "Confidence, arousal, belief", "Cohesion, ability, behaviour", "Cognitive, anxiety, belief", "The three parts of an attitude."],
+["What are the three components of the triadic model of attitudes?","Cognitive, affective, behavioural","Confidence, arousal, belief","Cohesion, ability, behaviour","Cognitive, anxiety, belief","Beliefs, feelings and actions."],
 ["What is an attitude?", "A predisposition to act in a particular way towards an attitude object", "A personality trait we are born with", "A state of alertness", "A type of anxiety", "The attitude object can be a person, sport or activity."],
 ["Which component of the triadic model is about beliefs and knowledge?", "Cognitive", "Affective", "Behavioural", "Somatic", "Cognitive = what you think or believe."],
 ["Which component of the triadic model is about actions?", "Behavioural", "Cognitive", "Affective", "Emotional", "Behavioural = how you act."],
@@ -165,7 +165,7 @@ c:[
 ["Strategies to control aggression","Cognitive (imagery, self-talk, counting to ten), somatic (breathing control, PMR), punish aggression / reward non-aggression, remove from situation, positive role models, give responsibility"],
 ["Features of aggression vs assertion", "Aggression: intent to harm, outside the rules, reactive, out of control, hostile. Assertion: controlled, well motivated, within the rules, goal-directed, no intent to harm"],
 ["Instrumental aggression", "Has an intent to harm but is within the rules (e.g. a punch in boxing) – a grey area"],
-["ASIF", "The four theories of aggression: Aggressive cue (Berkowitz), Social learning, Instinct, Frustration-aggression"],
+["Four theories of aggression","Aggressive cue (Berkowitz), Social learning, Instinct, Frustration-aggression. Memory aid: ASIF."],
 ["Cues for aggression", "Away pitch, local derby, sporting equipment (racquets, gloves), the opponent's behaviour, the main rival"],
 ["Strategies to prevent aggression", "Players: walk away, mental rehearsal / relaxation, peer pressure. Coaches: substitute, reinforce non-aggression, non-aggressive role models, give responsibility. Officials: apply rules fairly, punish (send off, fines)"]
 ],
@@ -184,7 +184,7 @@ q:[
 ["Which is a cognitive strategy to control aggression?", "Counting to ten or positive self-talk", "Breathing control", "PMR", "Biofeedback", "Breathing and PMR are somatic strategies."],
 ["What can an official do to prevent aggression?", "Apply rules fairly and punish aggression", "Ignore fouls", "Encourage retaliation", "Speed up the game", "Send-offs and fines deter aggression."],
 ["Which describes assertive behaviour?", "Controlled, within the rules and goal-directed", "Hostile and out of control", "Reactive with intent to harm", "Outside the rules", "Assertion is channelled aggression."],
-["ASIF stands for…", "Aggressive cue, Social learning, Instinct, Frustration-aggression", "Arousal, Stress, Instinct, Fear", "Assertion, Self-efficacy, Inhibition, Focus", "Anxiety, Somatic, Imagery, Flow", "The four theories of aggression."]
+["Which are the four theories of aggression?","Aggressive cue, social learning, instinct, frustration-aggression","Arousal, stress, instinct, fear","Assertion, self-efficacy, inhibition, focus","Anxiety, somatic, imagery, flow","Instinct theory says aggression is innate; social learning says it is copied."]
 ],
 e:[
 {q:"Explain the difference between aggression and assertion, using examples.",m:3,ao:"AO1 = 1, AO2 = 2",ms:["Aggression: intent to harm / outside the rules / hostile","e.g. punching an opponent / deliberately high tackle","Assertion: forceful but within the rules / no intent to harm / controlled","e.g. a strong legal shoulder charge in football / hard tackle in rugby"],x:""},
@@ -249,7 +249,7 @@ c:[
 ["Types of others (Zajonc)","Passive others: audience (spectators) and co-actors (others doing the same task without competing). Interactive others: competitors (co-actors in competition) and social reinforcers (coaches, teammates)"],
 ["Evaluation apprehension","Cottrell: anxiety from the perception of being judged by others. The audience being expert or significant others increases it"],
 ["Strategies to reduce social inhibition","Practise in front of an audience, selective attention / block out the crowd, train to the autonomous stage, reduce importance of the event, stress management, encourage support from significant others"],
-["BEDTOP", "Memory tool: The Behavioural Effects Due To Others Present (social facilitation)"],
+["Definition of social facilitation","The behavioural effects due to others being present. Memory aid: BEDTOP."],
 ["Zajonc's four others", "Audience, co-actors (same task, not competing), competitive co-actors (in direct competition), social reinforcers (e.g. the coach)"],
 ["Preventing social inhibition", "Get players familiar with playing in front of a crowd, gradually introduce evaluation, improve focus and selective attention"]
 ],
@@ -268,7 +268,7 @@ q:[
 ["How can selective attention help with social inhibition?", "It blocks out the crowd", "It increases arousal", "It adds more cues", "It increases evaluation apprehension", "Focus on relevant cues only."],
 ["A beginner performing a fine skill in front of a crowd is likely to…", "Perform worse", "Perform better", "Not be affected", "Become an expert", "High arousal makes the wrong dominant response more likely."],
 ["Training to the autonomous stage reduces social inhibition because…", "The dominant response is more likely to be correct", "Arousal disappears", "The crowd stops watching", "The skill becomes harder", "Well-learned skills hold up under pressure."],
-["BEDTOP stands for…", "The Behavioural Effects Due To Others Present", "Better Effort During Training On Pitch", "Basic Energy During The Opening Phase", "Belief, Effort, Drive, Training, Optimism, Pride", "A memory tool for social facilitation."]
+["Social facilitation is best defined as…","The behavioural effects due to others being present","Better effort during training","The energy gained from the opening phase","Belief, effort and drive from a coach","Positive effects are facilitation; negative effects are inhibition."]
 ],
 e:[
 {q:"Explain Zajonc's model of social facilitation.",m:4,ao:"AO1 = 4",ms:["Presence of others increases arousal","Increased arousal makes the dominant response more likely (drive theory)","Experts: dominant response is correct → social facilitation","Beginners: dominant response is incorrect → social inhibition","Gross / simple skills facilitated; fine / complex skills inhibited","Types of others: audience, co-actors, competitors, social reinforcers"],x:""},

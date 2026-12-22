@@ -268,7 +268,7 @@ c:[
 ["Energy continuum thresholds", "ATP-PC/anaerobic glycolytic threshold at about 10 s, when PC runs out. Anaerobic glycolytic/aerobic threshold at about 3 minutes"],
 ["Anaerobic glycolytic system: peak and limit", "Peaks at about 45 s and can last up to 2-3 minutes"],
 ["Anaerobic vs aerobic yield from glycogen", "Anaerobic glycolysis releases only about 5% of the energy in glycogen; the aerobic system releases about 95%"],
-["GKE", "Memory tool for the aerobic system: Glycolysis, Krebs cycle, Electron transport chain"],
+["Three stages of the aerobic system","Glycolysis, then the Krebs cycle, then the electron transport chain. Memory aid: GKE."],
 ["Krebs cycle: what happens", "Acetyl groups join oxaloacetic acid to form citric acid. Hydrogen is removed (to the ETC) and carbon forms CO₂ that is breathed out; 2 ATP are made"],
 ["Advantages of the anaerobic glycolytic system", "Fast ATP (few reactions), lasts longer than ATP-PC, lactic acid can be turned back into glycogen when O₂ is available, useful for a sprint finish"]
 ],
@@ -281,7 +281,7 @@ q:[
 ["Approximately how long does the ATP-PC system last at maximal intensity?","Up to about 10 seconds","Up to 3 minutes","Up to 30 minutes","Indefinitely","PC stores are very limited."],
 ["What does beta oxidation convert fatty acids into?","Acetyl coenzyme A","Pyruvic acid","Lactic acid","Glycogen","Acetyl CoA then enters the Krebs cycle."],
 ["Which pair of events mainly uses ATP-PC and anaerobic glycolysis (8-90 s)?", "200 m and 400 m", "Marathon and cross-country", "100 m and shot put", "1500 m and boxing", "Maximal efforts of 8-90 s use both anaerobic systems."],
-["GKE stands for…", "Glycolysis, Krebs cycle, electron transport chain", "Glucose, kinase, energy", "Glycogen, Krebs, enzymes", "Glycolysis, kinase, electrons", "The three stages of the aerobic system."],
+["What are the three stages of the aerobic system, in order?","Glycolysis, Krebs cycle, electron transport chain","Glucose, kinase, energy","Glycogen, Krebs, enzymes","Glycolysis, kinase, electrons","Glycolysis happens in the sarcoplasm; Krebs and the ETC in the mitochondria."],
 ["The anaerobic glycolytic system peaks at about…", "45 seconds", "5 seconds", "3 minutes", "10 minutes", "It can last up to 2-3 minutes."],
 ["What is the only usable source of energy for muscle contraction?", "ATP", "Glucose", "Phosphocreatine", "Fat", "Other fuels are used to resynthesise ATP."],
 ["Which enzyme breaks down ATP?", "ATPase", "Creatine kinase", "PFK", "Lactate dehydrogenase", "ATP → ADP + P + energy."],
@@ -372,7 +372,7 @@ c:[
 ["Physiological benefits of SAQ","Improved anaerobic capacity, muscle hypertrophy of fast twitch fibres, improved speed of contraction, improved neuromuscular coordination"],
 ["Benefits of altitude training", "More EPO → more red blood cells and haemoglobin, better O₂ transport, more capillaries, improved lactate tolerance. Diffusion gradient can fall by up to 50% at 5000 m"],
 ["HIIT example", "4 minutes made up of 8 × 20 s maximum effort work intervals, each followed by 10 s recovery (work interval anaerobic, recovery aerobic)"],
-["PAM", "Plyometrics memory tool: Pre-loading/pre-stretching (eccentric), Amortisation, Muscle contraction (concentric)"],
+["Three phases of a plyometric movement","Pre-loading/pre-stretch (eccentric), Amortisation (the brief transition), Muscle contraction (concentric). Memory aid: PAM."],
 ["Plyometric examples", "Legs: jumping, hopping and leaping over benches, boxes and hurdles. Arms: press-ups with mid-air claps, throwing and catching a heavy medicine ball"]
 ],
 q:[
@@ -381,7 +381,7 @@ q:[
 ["Which is a disadvantage of altitude training?","It is hard to train at high intensity","Increased haemoglobin","Increased red blood cell count","Improved oxygen carrying capacity","Lower pO₂ makes high intensity training difficult."],
 ["Which proprioceptor is involved in the stretch-shortening cycle?","Muscle spindles","Golgi tendon organs","Baroreceptors","Chemoreceptors","Spindles detect the eccentric stretch and trigger a stretch reflex."],
 ["SAQ stands for…","Speed, agility, quickness","Strength, agility, quickness","Speed, ability, quality","Stamina, agility, quickness","Speed, agility and quickness."],
-["In PAM, the A stands for…", "Amortisation", "Agility", "Aerobic", "Acceleration", "Pre-loading, Amortisation, Muscle contraction."],
+["In plyometrics, the short transition between the eccentric and concentric phases is the…","Amortisation phase","Agility phase","Aerobic phase","Acceleration phase","It should be as short as possible to use the stored elastic energy."],
 ["Altitude training is usually done at…", "2500 m or above", "500 m", "1000 m", "Sea level", "Partial pressure of O₂ is lower at 2500 m+."],
 ["Why does altitude reduce oxygen uptake?", "The partial pressure of oxygen is lower", "The air has a lower % of oxygen", "There is more carbon dioxide", "Haemoglobin stops working", "The % of O₂ is the same, but pO₂ is lower."],
 ["What is 'live high, train low'?", "Living at altitude but training at lower altitude", "Training at altitude but living at sea level", "Only training uphill", "Sleeping in a cold room", "It keeps training intensity high."],

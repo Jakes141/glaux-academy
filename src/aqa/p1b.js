@@ -13,7 +13,7 @@ c:[
 ["Zero transfer","One skill has no effect on another (e.g. swimming and archery)"],
 ["Bilateral transfer","Transfer of learning from one limb to the other (e.g. dribbling with the non-dominant foot)"],
 ["Justifying continuum placement","Exam rule: name the skill, say where it sits on the continuum AND explain why with reference to the definition"],
-["ACE FACE", "Characteristics of skill: Aesthetically pleasing, Consistent, Efficient, Fluent, Accurate, Controlled, Economical"],
+["Characteristics of skill","Aesthetically pleasing, Consistent, Efficient, Fluent, Accurate, Controlled, Economical. Memory aid: ACE FACE."],
 ["Classifications can change", "The same skill can sit in different places depending on the situation: a basketball dribble is closed in an isolated drill but open in a game"],
 ["Ensuring positive transfer", "Make practice realistic (close to the game), make sure the first skill is well learned before moving on, point out the similarities, and praise transfer"],
 ["Knapp's definition of skill (1963)", "A learned ability to bring about pre-determined results with the minimum outlay of time, energy or both. Skill is learned; ability is natural"]
@@ -25,7 +25,7 @@ q:[
 ["A golf swing is a high organisation skill because…","Its sub-routines are closely linked and hard to separate","It is performed in a stable environment","It needs lots of decisions","It uses large muscle groups","Organisation is about how easily the skill can be broken into parts."],
 ["Learning to dribble with your weaker foot after mastering your stronger foot is…","Bilateral transfer","Positive transfer","Negative transfer","Zero transfer","Bilateral = from limb to limb."],
 ["A rugby pass in open play is…","Open","Closed","Self-paced","Fine","Affected by opponents, teammates and the environment."],
-["Which of these is NOT one of the ACE FACE characteristics of skill?", "Natural", "Consistent", "Efficient", "Fluent", "Skill is learned; abilities are natural."],
+["Which of these is NOT a characteristic of skill?","Natural","Consistent","Efficient","Fluent","Skill is learned; abilities are natural."],
 ["Learning the badminton serve makes a tennis serve harder to learn because of the wrist action. This is…", "Negative transfer", "Zero transfer", "Bilateral transfer", "Positive transfer", "One skill hinders the learning of another."],
 ["Swimming and rock climbing have nothing in common. This is…", "Zero transfer", "Negative transfer", "Positive transfer", "Bilateral transfer", "No effect either way. Zero is not the same as negative."],
 ["A free throw in basketball is closest to which end of the open-closed continuum?", "Closed", "Open", "Externally paced", "Continuous", "The environment is stable and not affected by others."],
@@ -119,7 +119,7 @@ q:[
 ["In which stage of learning is the motor programme formed?", "Autonomous", "Cognitive", "Associative", "Plateau", "Cognitive = none, associative = forming, autonomous = formed."],
 ["A coach stops shouting at a player once they make a good tackle. This is…", "Negative reinforcement", "Punishment", "Positive reinforcement", "Drive reduction", "Removing an unpleasant stimulus after the correct response."],
 ["Performance getting worse at the end of a learning curve is called…", "Drive reduction", "A plateau", "Negative transfer", "Inhibition", "Mastery and lower motivation lower the drive to succeed."],
-["Which is a cause of a plateau in the MBCLTF memory tool?", "Targets set too low", "Too much variety", "Extended task", "New coach", "Many Bees Can Look Towards Flowers."],
+["Which is a cause of a performance plateau?","Targets set too low","Too much variety","Extended task","New coach","Others include boredom, fatigue, poor coaching and reaching the limit of ability."],
 ["Which stage of learning is a beginner who makes lots of errors in?", "Cognitive", "Associative", "Autonomous", "Plateau", "Trial and error and jerky movements are typical."],
 ["In which stage does the performer start using intrinsic feedback?", "Associative", "Cognitive", "Autonomous only", "Drive reduction", "Motor programmes are forming."],
 ["What is a learning plateau?", "No improvement in performance despite practice", "Rapid improvement", "The start of learning", "A drop in fitness", "Performance levels off."],
@@ -149,7 +149,7 @@ c:[
 ["Knowledge of performance (KP)","Feedback about the quality of the movement / technique. Used more at associative and autonomous stages"],
 ["Positive vs negative feedback","Positive = information about what was done well (motivates beginners). Negative = information about errors (corrects experts)"],
 ["Concurrent vs terminal feedback","Concurrent = during the performance. Terminal = after the performance"],
-["Feedback memory tool", "Perhaps Not Every Person Is Realistic: Positive, Negative, Extrinsic, Performance (KP), Intrinsic, Results (KR)"],
+["Types of feedback","Positive, Negative, Extrinsic, Performance (knowledge of performance, KP), Intrinsic, Results (knowledge of results, KR). Memory aid: Perhaps Not Every Person Is Realistic."],
 ["Feedback and stage of learning", "Cognitive: extrinsic, positive, KR. Associative: more KP, starting to use intrinsic. Autonomous: intrinsic, negative, detailed KP"]
 ],
 q:[
@@ -201,7 +201,7 @@ c:[
 ["Working memory features", "Limited capacity (about 5-9 items), lasts about 30 s unless rehearsed, filters information with selective attention, sends coded information to the LTM and retrieves motor programmes"],
 ["Long-term memory features", "Large capacity, stores information for a lifetime (e.g. you never forget how to swim), holds motor programmes; works two-way with the working memory"],
 ["Visuospatial sketchpad: two parts", "Visual cache (form and colour) and inner scribe (spatial and movement information)"],
-["Storing information in the LTM: memory tool", "Males And Females Can Run Charity Races: Mental practice, Association, Focus, Chunking, Rewards, Chaining, Repetition"],
+["Ways to store information in the long-term memory","Mental practice, Association, Focus (selective attention), Chunking, Rewards, Chaining, Repetition. Memory aid: Males And Females Can Run Charity Races."],
 ["Association", "Linking a new action or skill to emotions or actions already stored in the memory"],
 ["Motor programme", "A set of movements stored in the LTM that specify the components of a skill"]
 ],
