@@ -480,7 +480,7 @@ function TOPICS_HTML(){return `<div class="row" style="justify-content:space-bet
 function pPractice(){return `<h1 style="margin-top:6px">Compete</h1>
   <h2 style="margin-top:14px">Match day</h2><p class="prog">Questions from any topic, like the real exam. Favours ones you've missed or that are due to come back.</p>
   <section class="panel" style="margin-top:10px"><div class="mix">
-      <label>What<select id="mxMode"><option value="quiz">Quiz (10 questions)</option><option value="cards">Flashcards (20 cards)</option><option value="ext">Exam question: 8 or 15 marker</option><option value="exam">Exam question: any</option></select></label>
+      <label>What<select id="mxMode"><option value="quiz">Quiz (10 questions)</option><option value="cards">Flashcards (20 cards)</option><option value="calc">Calculations (10 questions)</option><option value="ext">Exam question: 8 or 15 marker</option><option value="exam">Exam question: any</option></select></label>
       <label>From<select id="mxScope"><option value="all">All topics</option><option value="weak">My 5 weakest topics</option><option value="p1">Paper 1</option><option value="p2">Paper 2</option>${SECS.map(s=>`<option value="s:${esc(s)}">${esc(s)}</option>`).join("")}</select></label>
       <div style="align-self:end"><button class="btn" id="mxGo" style="width:100%">Start</button></div>
     </div></section>
@@ -507,6 +507,8 @@ function bindPage(o){
   if($("#mxGo"))$("#mxGo").onclick=()=>{const sc=$("#mxScope").value,md=$("#mxMode").value;
     const pool=sc==="weak"?[...TOPICS].sort((a,b)=>weight(b)-weight(a)).slice(0,5):TOPICS.filter(t=>sc==="all"||(sc==="p1"&&t.p===1)||(sc==="p2"&&t.p===2)||sc==="s:"+t.s);
     if(!pool.length)return toast("No topics there yet");
+    if(md==="calc"){const L=pool.flatMap(t=>t.q.map((x,i)=>({t,i,x})).filter(o=>o.x[0].startsWith("Calculate"))).map(({t,i})=>({t,i}));if(!L.length)return toast("No calculations in those topics. Try All topics");
+      const d=L.filter(o=>!(P.q[o.t.id]||{})[o.i]||isDue("q",o.t,o.i)),r=L.filter(o=>!d.includes(o));return quiz(shuffle([...shuffle(d),...shuffle(r)].slice(0,10)),"Match day calculations")}
     if(md==="quiz")quiz(mixQ(pool,10),sc==="weak"?"Weakest topics quiz":"Match day quiz");else if(md==="cards")cards(mixC(pool,20),"Match day flashcards");else if(md==="ext")exam(mixE(pool,true),"Match day 8 or 15 marker");else exam(mixE(pool),"Match day exam question")};
   app.querySelectorAll("[data-mk]").forEach(b=>b.onclick=()=>P.mk[b.dataset.mk]&&b.dataset.edit!=="1"?mockResult(b.dataset.mk):mockEnter(b.dataset.mk));
   app.querySelectorAll("details.sec").forEach(d=>d.ontoggle=saveOpen);
