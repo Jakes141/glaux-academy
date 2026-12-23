@@ -213,7 +213,7 @@ q:[
 ["DCR stands for…","Detection, comparison, recognition","Decision, control, reaction","Detection, control, response","Display, comparison, response","Part of the perception stage."],
 ["Which two senses are external?", "Sight and hearing", "Touch and balance", "Kinesthesis and touch", "Balance and sight", "Touch, balance and kinesthesis are internal (proprioceptors)."],
 ["The sense of body position and muscle tension is…", "Kinesthesis", "Balance", "Touch", "Hearing", "Kinesthesis is an internal sense."],
-["In 'Males And Females Can Run Charity Races', the R's stand for…", "Rewards and repetition", "Rehearsal and recall", "Recognition and response", "Reaction and reflex", "Mental practice, Association, Focus, Chunking, Rewards, Chaining, Repetition."],
+["Which two strategies help store information in the long-term memory?","Rewards and repetition","Distraction and fatigue","Overload and stress","Guessing and rushing","Others are mental practice, association, focus, chunking and chaining."],
 ["Which part of the visuospatial sketchpad deals with movement?", "Inner scribe", "Visual cache", "Phonological loop", "Episodic buffer", "The visual cache holds form and colour."],
 ["Which mechanism in Whiting's model sends impulses to the muscles?", "Effector mechanism", "Perceptual mechanism", "Translatory mechanism", "Receptor systems", "Effector mechanism → muscular system → output data."],
 ["What is the correct order of the information processing model?", "Input → decision making → output → feedback", "Output → input → feedback → decision", "Feedback → output → input", "Decision → input → output", "Feedback links the output back to the input."],
