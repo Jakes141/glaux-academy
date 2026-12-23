@@ -127,7 +127,7 @@ q:[
 ["Minute ventilation is calculated by…","Tidal volume × breathing frequency","Stroke volume × heart rate","Tidal volume + IRV","Vital capacity × breathing frequency","VE = TV × f."],
 ["Which muscles are used for active expiration during exercise?","Internal intercostals and abdominals","Diaphragm and external intercostals","Sternocleidomastoid and scalenes","Pectoralis major and trapezius","Expiration becomes active during exercise."],
 ["Which lung volume decreases significantly during exercise?","Inspiratory reserve volume","Residual volume","Tidal volume","Minute ventilation","TV increases into the IRV, so IRV decreases."],
-["Gases move between alveoli and blood by…","Diffusion down a partial pressure gradient","Active transport","Osmosis","Muscular pumping","Diffusion from high to low partial pressure."],
+["Gases move between alveoli and blood by…","Diffusion down a partial pressure gradient","Active transport using energy from ATP","Osmosis from low to high concentration","Muscular pumping by the intercostal muscles","Diffusion from high to low partial pressure."],
 ["Which part of the brain controls breathing rate?","Respiratory control centre in the medulla oblongata","Cerebellum","Cardiac control centre","Hypothalamus","The RCC is in the medulla oblongata."],
 ["What is a typical resting minute ventilation?", "About 6 L/min", "About 0.5 L/min", "About 12 L/min", "About 60 L/min", "0.5 L × 12 breaths ≈ 6 L/min."],
 ["Which nerve stimulates the diaphragm?", "Phrenic nerve", "Vagus nerve", "Accelerator nerve", "Intercostal nerve", "The phrenic nerve carries impulses from the medulla to the diaphragm."],
@@ -180,7 +180,7 @@ q:[
 ["What do muscle spindles detect?","How far and how fast a muscle is stretched","Tension in the tendon","Blood pressure","Blood acidity","Spindles trigger the stretch reflex."],
 ["Which fibre type has the largest motor neurone?", "Fast glycolytic (Type IIx)", "Slow oxidative (Type I)", "Fast oxidative glycolytic (Type IIa)", "They are all the same size", "Large neurones carry fast, forceful impulses."],
 ["What is autogenic inhibition?", "Relaxation of a muscle caused by Golgi tendon organs sensing high tension", "Contraction of a muscle caused by muscle spindles", "The antagonist relaxing as the agonist contracts", "A build-up of lactate stopping contraction", "This is what makes PNF work."],
-["Can one motor unit contain both slow and fast twitch fibres?", "No, all fibres in a motor unit are the same type", "Yes, always", "Only in the legs", "Only after training", "One unit, one fibre type."],
+["Can one motor unit contain both slow and fast twitch fibres?", "No, all fibres in a motor unit are the same type", "Yes, most motor units contain a mix of both", "Only in large muscles such as the quadriceps", "Only after years of endurance training", "One unit, one fibre type."],
 ["Which fibre type has the highest myoglobin content?", "Slow twitch (Type I)", "Fast glycolytic (Type IIx)", "Fast oxidative glycolytic (Type IIa)", "All are equal", "Myoglobin stores oxygen for aerobic work."],
 ["Which fibre type would an 800 m runner rely on most alongside Type I?", "Fast oxidative glycolytic (Type IIa)", "Fast glycolytic only", "Smooth muscle", "Cardiac muscle", "Type IIa works both aerobically and anaerobically."],
 ["Which fibre type fatigues most quickly?", "Fast glycolytic (Type IIx)", "Slow twitch (Type I)", "Fast oxidative glycolytic (Type IIa)", "None of them fatigue", "Type IIx relies on anaerobic energy."],
@@ -348,7 +348,7 @@ q:[
 ["What is VO₂ max?", "The maximum volume of oxygen taken up and used per minute", "The oxygen used at rest", "The oxygen owed after exercise", "The amount of oxygen in the lungs", "Measured in ml/kg/min."],
 ["What is the most accurate way to measure VO₂ max?", "Direct gas analysis on a treadmill to exhaustion", "Multi-stage fitness test", "Harvard step test", "Cooper 12-minute run", "Field tests only predict VO₂ max."],
 ["An RER of about 0.7 shows the main fuel is…", "Fat", "Carbohydrate", "Protein", "Phosphocreatine", "1.0 = carbohydrate."],
-["What does indirect calorimetry measure?", "O₂ consumed and CO₂ produced to work out energy use", "Blood lactate", "Heart rate", "Body fat %", "It uses gas analysis."],
+["What does indirect calorimetry measure?", "O₂ consumed and CO₂ produced to work out energy use", "Blood lactate levels to work out the lactate threshold", "Heart rate response to set training zones", "Body fat percentage using skinfold sites", "It uses gas analysis."],
 ["Which helps to raise VO₂ max?", "More capillaries and mitochondria", "Fewer red blood cells", "A smaller stroke volume", "Smoking", "These improve oxygen delivery and use."]
 ],
 e:[
