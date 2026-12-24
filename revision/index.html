@@ -215,6 +215,11 @@ h3{font-weight:600!important}
 .tcard{flex:0 0 100%;scroll-snap-align:center;padding:0 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
 .tico{width:72px;height:72px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center;color:#FF8A1F;margin-bottom:6px}.tico svg{width:38px!important;height:auto!important}
 .tcard small{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ot)}.tcard h2{font-size:22px!important}.tcard p{margin:0;color:var(--mute);line-height:1.5;min-height:4.5em}
+.towl{animation:owlin .6s cubic-bezier(.2,1.4,.4,1) both;margin-bottom:4px}.towl svg{display:block;width:92px!important;height:auto!important;animation:owlbob 3s ease-in-out .8s infinite}
+.tsay{position:relative;background:var(--sel,#16263D);border:1px solid #FF8A1F;border-radius:14px;padding:14px 16px;margin-top:10px;animation:sayin .4s ease-out .45s both}.tsay:before{content:"";position:absolute;top:-9px;left:50%;width:16px;height:16px;background:inherit;border-left:1px solid #FF8A1F;border-top:1px solid #FF8A1F;transform:translateX(-50%) rotate(45deg)}
+.tsay h2{margin:0 0 4px;font-size:22px!important}.tsay p{margin:0;min-height:0!important;color:var(--ink)!important}.tw .tnext{min-height:0!important;font-size:14px;margin-top:6px!important}
+@keyframes owlin{from{opacity:0;transform:scale(.6) translateY(10px)}}@keyframes sayin{from{opacity:0;transform:translateY(8px)}}@keyframes owlbob{50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.towl,.towl svg,.tsay{animation:none}}
 .tdots{display:flex;justify-content:center;gap:6px;margin:16px 0 12px}.tdots i{width:7px;height:7px;border-radius:4px;background:var(--line);transition:width .2s}.tdots i.on{width:20px;background:#FF8A1F}
 .tbtns{display:flex;justify-content:space-between;align-items:center;padding:0 20px}.tbtns .btn{min-width:110px}
 .rptw{margin-top:10px;text-align:right}.rpt{background:none;border:0;color:var(--mute);font-size:12.5px;text-decoration:underline;padding:6px 0;min-height:32px;cursor:pointer}.rptd{font-size:12.5px;color:var(--green)}
@@ -3151,13 +3156,13 @@ function confirmBox(msg,yes){const d=document.createElement("div");d.style.cssTe
 function tour(){if(document.getElementById("tour"))return;
   const ic=k=>`<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[k]}</svg>`;
   const logo=(document.querySelector(".brand svg")||{}).outerHTML||"";
-  const C=[{i:logo,k:"Welcome",t:"Welcome to Glaux",p:"A level PE revision in short sessions. Here's a 30-second tour of how it works."},
+  const C=[{w:1,i:logo.replace(/width="\d+" height="\d+"/,'width="92" height="117"').replace(/id="gxcl"/g,'id="gxcl2"').replace(/url\(#gxcl\)/g,'url(#gxcl2)'),k:"Welcome",t:"Hi, I'm Glaux!",p:"Pronounced as Glowks, the Greek owl of wisdom. I'll be your revision coach!"},
    {i:ic("topics"),k:"Train tab",t:"Train topic by topic",p:"Pick a topic for flashcards, a 10-question quiz or exam questions. Rate each flashcard and Glaux brings it back at the right time in Rematch on Home."},
    {i:ic("practice"),k:"Compete tab",t:"Compete",p:"Play Match day with questions from any topic, like the real exam, or take on Sudden death and Beat the clock."},
    {i:ic("mocks"),k:"My mocks tab",t:"Use your mock results",p:"Done a past paper? Enter your marks for each question and Glaux tells you which topics to revise next."},
    {i:ic("progress"),k:"Progress tab",t:"Track your progress",p:"Earn XP, medals and athlete levels. Three sessions a week builds a streak. Progress saves on this device, so back it up from Progress."}];
   const d=document.createElement("div");d.id="tour";d.className="tour";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","How to use Glaux");
-  d.innerHTML=`<div class="tbox"><div class="ttrack">${C.map(c=>`<section class="tcard"><div class="tico">${c.i}</div><small>${c.k}</small><h2>${c.t}</h2><p>${c.p}</p></section>`).join("")}</div><div class="tdots">${C.map(()=>"<i></i>").join("")}</div><div class="tbtns"><button class="back" id="tSkip" type="button">Skip</button><button class="btn" id="tNext" type="button">Next</button></div></div>`;
+  d.innerHTML=`<div class="tbox"><div class="ttrack">${C.map(c=>c.w?`<section class="tcard tw"><div class="towl">${c.i}</div><div class="tsay"><h2>${c.t}</h2><p>${c.p}</p></div><p class="tnext">Here's a 30-second tour of how it works.</p></section>`:`<section class="tcard"><div class="tico">${c.i}</div><small>${c.k}</small><h2>${c.t}</h2><p>${c.p}</p></section>`).join("")}</div><div class="tdots">${C.map(()=>"<i></i>").join("")}</div><div class="tbtns"><button class="back" id="tSkip" type="button">Skip</button><button class="btn" id="tNext" type="button">Next</button></div></div>`;
   document.body.appendChild(d);
   const tr=d.querySelector(".ttrack"),dots=[...d.querySelectorAll(".tdots i")],nx=d.querySelector("#tNext");let i=0;
   const upd=()=>{i=Math.round(tr.scrollLeft/tr.clientWidth);dots.forEach((x,j)=>x.classList.toggle("on",j===i));nx.textContent=i===C.length-1?"Let's go":"Next"};
