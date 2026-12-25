@@ -126,6 +126,7 @@ button{cursor:pointer}
 .q{font-size:19px;font-weight:500;margin-top:10px}
 .prog{font-size:14px;color:var(--mute)}
 textarea{width:100%;min-height:150px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:12px;font-size:16px;margin-top:10px}
+.q p{margin:0 0 10px}.q p:last-child{margin-bottom:0}.qul{margin:0 0 10px;padding-left:22px}.qul li{margin:3px 0}.qtw{overflow-x:auto;margin:4px 0 12px}.qtb{border-collapse:collapse;font-size:14px;line-height:1.35;min-width:60%}.qtb th,.qtb td{border:1px solid var(--line);padding:5px 8px;text-align:left;font-variant-numeric:tabular-nums}.qtb th{background:var(--sel,#16263D);font-weight:700}.qtb td{min-width:56px}
 .ms label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
 .ms input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--sky)}
 .tip{font-size:14px;color:var(--mute);margin-top:10px}
@@ -602,14 +603,18 @@ function quiz(list,title,pane){
 }
 
 // ---------- exam questions ----------
+function qHTML(e){const ls=e.q.split("\n");let h="",ul=[],tb=e.tb?`<div class="qtw"><table class="qtb">${e.tb.map((r,ri)=>`<tr>${r.map((c,ci)=>ri===0||ci===0?`<th scope="${ri===0?"col":"row"}">${esc(c)}</th>`:`<td>${esc(c)||"&nbsp;"}</td>`).join("")}</tr>`).join("")}</table></div>`:"";
+  const fl=()=>{if(ul.length){h+=`<ul class="qul">${ul.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;ul=[]}};
+  ls.forEach((l,i)=>{if(l.startsWith("• "))ul.push(l.slice(2));else{fl();h+=`<p>${esc(l)}</p>`;if(i===0&&tb){h+=tb;tb=""}}});fl();return h+tb}
+function qShort(e){const t=e.q.split("\n").filter(l=>!l.startsWith("• ")).join(" ");return t.length>190?t.slice(0,187)+"…":t}
 function examList(t,pane){
   pane.innerHTML=`<p class="prog" style="margin-top:16px">Write your answer, then mark it yourself against the mark scheme.</p>`+t.e.map((e,k)=>{const sc=(P.e[t.id]||{})[k];
-    return `<button class="tile" data-x="${k}" style="width:100%;margin-top:10px"><h3>${esc(e.q)}</h3><div class="meta"><span>${e.m} marks</span><span>${sc!=null?"Last: "+Math.round(sc*e.m)+"/"+e.m:"Not tried"}</span></div></button>`}).join("");
+    return `<button class="tile" data-x="${k}" style="width:100%;margin-top:10px"><h3>${esc(qShort(e))}</h3><div class="meta"><span>${e.m} marks</span><span>${sc!=null?"Last: "+Math.round(sc*e.m)+"/"+e.m:"Not tried"}</span></div></button>`}).join("");
   pane.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>exam({t,i:+b.dataset.x},null,pane));
 }
 function exam(item,title,pane,timed){
   pane=pane||shell(title);const {t,i}=item,e=t.e[i],ext=e.m>=8,lim=Math.round(e.m*1.15)*60,t0=Date.now();let used=0,tm;
-  pane.innerHTML=`<div class="panel"><p class="prog">${esc(t.t)} · ${e.m} marks${ext?" · extended answer":""}</p><div class="q">${esc(e.q)}</div>
+  pane.innerHTML=`<div class="panel"><p class="prog">${esc(t.t)} · ${e.m} marks${ext?" · extended answer":""}</p><div class="q">${qHTML(e)}</div>
   ${ext?howTo(e.m):""}
   <textarea id="ans" placeholder="Write your answer here. Aim for about ${ext?e.m*30:e.m*25} words."></textarea>
   <div class="row" style="margin-top:10px;justify-content:space-between"><button class="btn" id="rev">${timed?"I've finished":"Show the mark scheme"}</button>${timed?`<span class="timer" id="tmr" role="timer" aria-label="Time left">${Math.floor(lim/60)}:00</span>`:""}</div><div id="ms"></div></div>`;
