@@ -19,10 +19,10 @@
 <link rel="preload" href="fonts/db5ae3568c.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/7c0cd66812.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="fonts/fonts.css?v=3">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("rev-aqa-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}
 function toggleTheme(){const r=document.documentElement,t=r.dataset.theme==="light"?"dark":"light";r.dataset.theme=t;try{localStorage.setItem("rev-aqa-theme",t)}catch(e){}}</script>
-<script>window.goatcounter={no_onload:true};if(/(^|\.)glaux-academy\.co\.uk$/.test(location.hostname)){const g=document.createElement("script");g.async=true;g.dataset.goatcounter="https://glaux.goatcounter.com/count";g.src="https://gc.zgo.at/count.js";g.onload=()=>gcHit();document.head.appendChild(g)}
+<script>if(/(^|\.)glaux-academy\.co\.uk$/.test(location.hostname)){const g=document.createElement("script");g.defer=true;g.src="https://cloud.umami.is/script.js";g.dataset.websiteId="1c88e341-c5b0-47e0-921c-78ef2e304f13";g.dataset.autoTrack="false";g.dataset.domains="glaux-academy.co.uk";g.onload=()=>gcHit();document.head.appendChild(g)}
 if(/(^|\.)glaux-academy\.co\.uk$/.test(location.hostname)&&"serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}
-function gcHit(){try{if(window.goatcounter&&goatcounter.count){const h=decodeURIComponent(location.hash.slice(1))||"home";goatcounter.count({path:"/revision/"+h,title:h})}}catch(e){}}
-function gcEvent(n){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:n,title:n,event:true})}catch(e){}}</script>
+function gcHit(){try{if(window.umami){const h=decodeURIComponent(location.hash.slice(1))||"home";umami.track(p=>({...p,url:"/revision/"+h,title:h}))}}catch(e){}}
+function gcEvent(n,d){try{if(window.umami)d?umami.track(n,d):umami.track(n)}catch(e){}}</script>
 <style>
 /* VOICE: encouraging coach, short and direct, built for phones on the bus.
    IDEA: a training log: each topic is a session, the progress bars are your training load.
@@ -3540,7 +3540,7 @@ function addReports(){app.querySelectorAll(".q, .flash").forEach(el=>{if(el._rp)
 document.addEventListener("click",e=>{const b=e.target.closest(".rpt");if(!b)return;
   const w=b.parentElement,el=w._el||w.previousElementSibling;let q=el.classList.contains("flash")?(el.querySelector(".f")||{}).textContent:el.textContent;
   q=(q||"").replace(/\s+/g," ").trim().slice(0,90);const pg=decodeURIComponent(location.hash.slice(1))||"home";
-  gcEvent("report: "+pg+" | "+q);w.innerHTML='<span class="rptd">Thanks, we\u2019ll check it.</span>'});
+  gcEvent("report",{page:pg,question:String(q).slice(0,400)});w.innerHTML='<span class="rptd">Thanks, we\u2019ll check it.</span>'});
 new MutationObserver(()=>addReports()).observe(document.getElementById("app"),{childList:true,subtree:true});
 document.addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;const g=c.parentElement,sel=document.getElementById(g.dataset.for);g.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));if(sel){sel.value=c.dataset.v;sel.dispatchEvent(new Event("change"))}});
 addEventListener("hashchange",route);{const bs=document.querySelector(".brand svg");if(bs)bs.outerHTML=coach("normal",36);const wm=document.querySelector(".top .wm");if(wm){wm.removeAttribute("style");wm.textContent="GLAUX"}}route();
