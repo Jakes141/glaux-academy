@@ -21,7 +21,8 @@
 function toggleTheme(){const r=document.documentElement,t=r.dataset.theme==="light"?"dark":"light";r.dataset.theme=t;try{localStorage.setItem("rev-aqa-theme",t)}catch(e){}}</script>
 <script>if(/(^|\.)glaux-academy\.co\.uk$/.test(location.hostname)){const g=document.createElement("script");g.defer=true;g.src="https://cloud.umami.is/script.js";g.dataset.websiteId="1c88e341-c5b0-47e0-921c-78ef2e304f13";g.dataset.autoTrack="false";g.dataset.domains="glaux-academy.co.uk";g.onload=()=>gcHit();document.head.appendChild(g)}
 if(/(^|\.)glaux-academy\.co\.uk$/.test(location.hostname)&&"serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}
-function gcHit(){try{if(window.umami){const h=decodeURIComponent(location.hash.slice(1))||"home";umami.track(p=>({...p,url:"/revision/"+h,title:h}))}}catch(e){}}
+function gcHit(){try{if(window.umami){const h=decodeURIComponent(location.hash.slice(1))||"home";umami.track(p=>({...p,url:"/revision/"+h,title:h}));weekPing()}}catch(e){}}
+function weekPing(){try{const m=x=>{const d=new Date(x);d.setHours(12,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7);return d},w=m(Date.now()),k=w.toISOString().slice(0,10);if(localStorage.getItem("rev-aqa-wkping")===k)return;let f=localStorage.getItem("rev-aqa-first");const nw=!f;if(nw){f=k;localStorage.setItem("rev-aqa-first",k)}localStorage.setItem("rev-aqa-wkping",k);umami.track("active-week",{week:k,weeks_since_start:Math.round((w-m(f+"T12:00"))/6048e5),new_student:nw?"yes":"no"})}catch(e){}}
 function gcEvent(n,d){try{if(window.umami)d?umami.track(n,d):umami.track(n)}catch(e){}}</script>
 <style>
 /* VOICE: encouraging coach, short and direct, built for phones on the bus.
