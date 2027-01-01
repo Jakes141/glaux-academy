@@ -43,7 +43,9 @@ q:[
 ["Which is a problem schools face offering outdoor education?", "Cost, staffing and health and safety", "Too much timetable space", "Too many qualified staff", "No perceived risk", "Location and time are problems too."],
 ["Real risk in outdoor activities is…", "Actual danger outside the person's control", "A controlled sense of danger", "Always removed completely", "Only found in PE lessons", "Schools try to remove real risk but keep perceived risk."],
 ["What are the three parts of the triangular model of PE?", "PE lessons, school sport and recreation", "Foundation, participation and elite", "Cognitive, affective and behavioural", "Teachers, coaches and parents", "They link the school's PE programme."],
-["Which statement compares recreation with sport correctly?", "Recreation has flexible rules; sport has strict NGB rules", "Recreation is compulsory; sport is optional", "Recreation is elitist; sport is for all", "Recreation has officials; sport does not", "Recreation is self-regulated."]
+["Which statement compares recreation with sport correctly?", "Recreation has flexible rules; sport has strict NGB rules", "Recreation is compulsory; sport is optional", "Recreation is elitist; sport is for all", "Recreation has officials; sport does not", "Recreation is self-regulated."],
+// graph and diagram questions (figures in zfigs.js)
+["The pyramid shows the sport development continuum. What is level X?","Performance","Recreation","Grassroots","Talent ID","From the bottom: foundation (basic skills), participation (taking part for fun and health), performance (club level, better coaching and competition) and elite (national and international)."]
 ],
 e:[
 {"q": "Describe three characteristics of physical recreation.", "m": 3, "ao": "AO1 = 3", "ms": ["Voluntary / done by choice in free time (1)", "Focus on fun, enjoyment and taking part rather than winning (1)", "Flexible or relaxed rules; self-officiated (1)", "Done for health and fitness / to relax (1)", "Participants decide when, where and for how long (1)"], "x": "Max 3."},

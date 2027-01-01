@@ -129,7 +129,9 @@ q:[
 ["Giving an unpleasant stimulus to weaken an incorrect response is…", "Punishment", "Negative reinforcement", "Positive reinforcement", "A satisfier", "Punishment weakens the S-R bond."],
 ["What are Bandura's four stages, in order?", "Attention, retention, motor production, motivation", "Retention, attention, motivation, motor production", "Motivation, attention, retention, matching", "Detection, comparison, recognition, response", "These lead to a matching performance."],
 ["A demonstration is more likely to be copied if the model is…", "Of similar ability and high status", "Inconsistent", "Unrelated to the learner", "Punished", "Relevant, reinforced and respected models get copied."],
-["In Vygotsky's theory, 'MKO' stands for…", "More Knowledgeable Other", "Main Knowledge Outcome", "Motor Knowledge Organiser", "Most Known Opponent", "A coach, team mate or parent who knows more."]
+["In Vygotsky's theory, 'MKO' stands for…", "More Knowledgeable Other", "Main Knowledge Outcome", "Motor Knowledge Organiser", "Most Known Opponent", "A coach, team mate or parent who knows more."],
+// graph and diagram questions (figures in zfigs.js)
+["The learning curve shows a performer's progress. What does section C show?","A plateau","Rapid improvement","A slow start","Drive reduction","C is a plateau: performance stays the same despite practice. Causes include boredom, fatigue, poor coaching and reaching the limit of ability. Rapid improvement is B."]
 ],
 e:[
 {"q": "A coach demonstrates a tennis forehand drive to a beginner.\nAnalyse how the attention and retention stages of Bandura's model affect whether the beginner learns the skill.", "m": 3, "ao": "AO3 = 3", "ms": ["Attention: the demonstration must be accurate, by a respected or similar model, with key cues highlighted, so the beginner focuses on the right parts (1)", "Retention: short, repeated demonstrations and mental rehearsal help store the image in memory (1)", "If attention or retention fails, the beginner cannot reproduce the forehand, however motivated (1)", "Motor reproduction then depends on the beginner having the ability to copy it (1)"], "x": "Max 3. Link each stage to the outcome for the learner."},
@@ -225,7 +227,9 @@ q:[
 ["The sporting environment (ball, crowd, opponents) is called the…", "Display", "Effector", "Translatory mechanism", "Episodic buffer", "Information is taken in from the display."],
 ["Which sense comes from proprioceptors?", "Balance", "Sight", "Hearing", "Smell", "Touch, balance and kinesthesis are internal."],
 ["How can a coach improve a performer's selective attention?", "Make the stimulus more intense, e.g. a brightly coloured ball", "Add more irrelevant information", "Reduce practice", "Remove all cues", "Practice and training with distractions also help."],
-["Which part of the visuospatial sketchpad holds form and colour?", "Visual cache", "Inner scribe", "Phonological loop", "Episodic buffer", "The inner scribe holds spatial and movement information."]
+["Which part of the visuospatial sketchpad holds form and colour?", "Visual cache", "Inner scribe", "Phonological loop", "Episodic buffer", "The inner scribe holds spatial and movement information."],
+// graph and diagram questions (figures in zfigs.js)
+["The diagram shows the working memory model. What is box X?","The episodic buffer","The central executive","The sensory memory","The motor programme","The episodic buffer links information from the visuospatial sketchpad and phonological loop in time order and sends it to and from the long-term memory."]
 ],
 e:[
 {"q": "A footballer receives a pass while under pressure from a defender.\nAnalyse how the central executive and the visuospatial sketchpad help the footballer decide what to do next.", "m": 3, "ao": "AO3 = 3", "ms": ["The central executive controls attention, filtering relevant information (selective attention) and passing it to the slave systems (1)", "The visuospatial sketchpad holds visual information on the positions and movement of teammates and the defender (1)", "This is compared with motor programmes from the long-term memory (via the episodic buffer) to select the best option quickly (1)"], "x": "Say what each part does AND how it helps the decision."},
@@ -276,7 +280,9 @@ q:[
 ["Which part of Whiting's model interprets information using DCR?", "Perceptual mechanism", "Effector mechanism", "Muscular system", "Translatory mechanism", "DCR = detection, comparison, recognition."],
 ["Which strategy improves response time?", "Practise reacting to the specific stimulus", "Ignore the opponent", "Increase the number of choices", "Reduce stimulus intensity", "Mental practice and focusing on cues also help."],
 ["According to Hick's law, adding more possible responses…", "Increases choice reaction time", "Decreases choice reaction time", "Has no effect", "Removes the PRP", "Reaction time rises as choices increase."],
-["What is the sensory consequences parameter?", "How the movement feels during the action", "Where the performer is before moving", "The result of the movement", "What the performer plans to do", "Part of the recognition schema."]
+["What is the sensory consequences parameter?", "How the movement feels during the action", "Where the performer is before moving", "The result of the movement", "What the performer plans to do", "Part of the recognition schema."],
+// graph and diagram questions (figures in zfigs.js)
+["The graph shows reaction time against the number of choices. What does it show?","Reaction time rises as choices increase, but by less each time","Reaction time falls as the number of choices increases","The number of choices has no effect on reaction time","Reaction time doubles with every extra choice","This is Hick's law. Choice reaction time rises with the number of choices, but the rise slows, because reaction time increases with the log of the number of choices."]
 ],
 e:[
 {"q": "Explain how a rugby player could use the psychological refractory period to get past a defender.", "m": 3, "ao": "AO2 = 3", "ms": ["The attacker gives a first stimulus, such as a dummy pass or a step one way (1)", "The defender starts to process the first stimulus; the second stimulus (the real move) arrives before the first is processed, as only one stimulus can be processed at a time (single channel hypothesis) (1)", "This delays the defender's response time, giving the attacker time and space to get past (1)"], "x": "Use the sporting example throughout."},

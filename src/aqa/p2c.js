@@ -105,7 +105,11 @@ q:[
 ["Which describes a peak flow experience?", "Total absorption, control and effortless performance", "High cognitive anxiety", "Low arousal and boredom", "Being distracted by the crowd", "Achieved with optimal arousal and focus."],
 ["Which system controls arousal levels in the brain?", "Reticular activating system (RAS)", "Cardiac control centre", "Phonological loop", "Sympathetic nerve", "Introverts have naturally high RAS arousal."],
 ["How is ZOF different from inverted U?", "Optimum arousal is a zone, not a single point", "It has no optimum", "It is linear", "It only applies to beginners", "Each performer has their own zone."],
-["Which can stop a performer reaching peak flow?", "Poor preparation or injury", "Optimal arousal", "Clear goals", "Confidence", "Environmental factors like referee decisions can too."]
+["Which can stop a performer reaching peak flow?", "Poor preparation or injury", "Optimal arousal", "Clear goals", "Confidence", "Environmental factors like referee decisions can too."],
+// graph and diagram questions (figures in zfigs.js)
+["Using inverted U theory, at which point is a performer at their optimal level of arousal?","Y","X","Z","Between Y and Z","Y is the top of the curve: moderate arousal gives the best performance. X is under-aroused and Z is over-aroused."],
+["Which theory of arousal does this graph show?","Drive theory","Inverted U theory","Catastrophe theory","Zone of optimal functioning","Drive theory says performance rises in a straight line as arousal increases, because high arousal brings out the dominant response."],
+["The graph shows catastrophe theory for a performer with high cognitive anxiety. What happens at point X?","Performance drops suddenly and dramatically","Performance improves to its peak","Performance declines slowly and gradually","Arousal falls back to a low level","With high cognitive anxiety, rising somatic arousal past the optimum causes a sudden, dramatic drop in performance (the catastrophe), not the gradual decline of inverted U."]
 ],
 e:[
 {"q": "Using catastrophe theory, explain why a performer's performance might suddenly decline.", "m": 3, "ao": "AO2 = 3", "ms": ["As somatic arousal increases, performance improves up to an optimum point (1)", "If cognitive anxiety is also high, a further rise in somatic arousal causes a sudden, dramatic drop in performance (the catastrophe) (1)", "Performance cannot recover simply by reducing arousal slightly; arousal must be lowered a lot first (1)"], "x": "Mention both somatic arousal and cognitive anxiety."},
@@ -145,7 +149,9 @@ q:[
 ["Which is a disadvantage of observing anxiety?", "It is subjective and needs a trained observer", "It is not in a real setting", "It is always dishonest", "It cannot be done in sport", "Behaviour may change if the performer knows they are watched."],
 ["When does somatic anxiety typically rise sharply?", "Just before the event", "Days before the event", "Only after the event", "It never changes", "Cognitive anxiety builds earlier."],
 ["Somatic anxiety has what relationship with performance?", "An inverted U shape", "A negative linear effect", "A positive linear effect", "No effect", "Cognitive anxiety has a negative linear effect."],
-["Why might a performer give a 'socially desirable' answer on a questionnaire?", "To look good rather than answer honestly", "To make the test valid", "Because the test is physiological", "Because they are not anxious", "This makes results less valid."]
+["Why might a performer give a 'socially desirable' answer on a questionnaire?", "To look good rather than answer honestly", "To make the test valid", "Because the test is physiological", "Because they are not anxious", "This makes results less valid."],
+// graph and diagram questions (figures in zfigs.js)
+["The graph shows multidimensional anxiety theory. Which line shows cognitive anxiety?","A, because performance falls steadily as it rises","B, because performance falls steadily as it rises","A, because it follows an inverted U","B, because it follows an inverted U","Cognitive anxiety (A) has a negative linear effect: the more you worry, the worse you perform. Somatic anxiety (B) follows an inverted U."]
 ],
 e:[
 {"q": "Evaluate the use of observation to measure a performer's anxiety.", "m": 3, "ao": "AO3 = 3", "ms": ["Takes place in a real setting, during performance (1)", "Does not rely on the performer answering honestly (1)", "The observer needs training and must know the performer's normal behaviour / can be subjective (1)", "Cannot directly see cognitive anxiety; behaviour may have other causes / time-consuming (1)"], "x": "Max 2 if only advantages or only disadvantages are given."},
@@ -315,7 +321,9 @@ q:[
 ["Which is one of Carron's antecedents of cohesion?", "Leadership factors", "Drive", "Catharsis", "Attribution", "Environmental, personal, leadership and team factors."],
 ["Which is a feature of a team?", "A shared goal and collective identity", "No communication", "Members working on unrelated goals", "No interaction", "Teams also interact and communicate."],
 ["Which helps promote team cohesion?", "Team meetings and a group identity", "Cliques", "Unclear tactics", "No rewards", "Clear roles and communication help too."],
-["Team size is an example of which Carron antecedent?", "Environmental", "Personal", "Leadership", "Team", "Environmental factors include size and time."]
+["Team size is an example of which Carron antecedent?", "Environmental", "Personal", "Leadership", "Team", "Environmental factors include size and time."],
+// graph and diagram questions (figures in zfigs.js)
+["Gap X shows the difference between a team's potential and actual productivity. What does it represent?","Losses due to faulty processes","The team's level of social cohesion","The effect of a supportive audience","The leader's preferred behaviour","Steiner: actual productivity = potential productivity − losses due to faulty processes (coordination losses and motivation losses such as social loafing). The Ringelmann effect shows the gap grows with group size."]
 ],
 e:[
 {"q": "Analyse how social loafing could affect the performance of a tug-of-war team.", "m": 3, "ao": "AO3 = 3", "ms": ["Individual effort cannot be identified, so some members reduce their effort (1)", "The Ringelmann effect: average individual effort falls as group size increases (1)", "Motivation losses are faulty processes, so actual productivity falls below potential productivity and the team pulls with less force (1)"], "x": "Link loafing to the team's overall result."},
@@ -389,7 +397,9 @@ q:[
 ["What is attribution retraining?", "Changing a performer's reasons for failure to restore motivation", "Changing their technique", "Changing the coach", "Training attribution in matches only", "Shift failure to unstable or controllable causes."],
 ["Believing you are no good at any sport is…", "General learned helplessness", "Specific learned helplessness", "Mastery orientation", "Self-efficacy", "Specific is about one sport or skill."],
 ["Which attribution for failure helps keep a performer persisting?", "Lack of effort", "Low ability", "The task is too hard forever", "Bad genes", "Effort is unstable and controllable."],
-["Which helps prevent learned helplessness?", "Setting achievable goals and giving praise", "Blaming low ability", "Removing all success", "Outcome goals only", "Build success experiences and self-efficacy."]
+["Which helps prevent learned helplessness?", "Setting achievable goals and giving praise", "Blaming low ability", "Removing all success", "Outcome goals only", "Build success experiences and self-efficacy."],
+// graph and diagram questions (figures in zfigs.js)
+["The diagram shows Weiner's model of attribution. What goes in box X?","Effort","Ability","Task difficulty","Luck","Effort is internal (it comes from the performer) and unstable (it can change). Coaches use attribution retraining to blame failure on effort, which can be improved."]
 ],
 e:[
 {"q": "Using Weiner's model, explain how a coach could use attribution retraining after a heavy defeat.", "m": 3, "ao": "AO2 = 3", "ms": ["The coach encourages players to attribute the defeat to internal, unstable factors such as effort (1)", "Or to external factors such as luck or the quality of the opponent (1)", "This shows the defeat can be changed next time, maintaining motivation and preventing learned helplessness (1)"], "x": "Use the dimensions of Weiner's model."},
@@ -536,7 +546,9 @@ q:[
 ["What is thought stopping?", "Using a trigger to replace a negative thought", "Stopping all thinking during play", "A breathing technique", "A type of biofeedback", "E.g. a cricketer tapping the bat on the crease."],
 ["How does a warm-up help manage stress?", "It reduces somatic and cognitive anxiety", "It only raises heart rate", "It increases worry", "It removes all arousal", "Physical preparation and a focused routine both help."],
 ["Psychological skills training is…", "Practising cognitive techniques so they work under pressure", "Weight training to build strength under load", "Fitness testing to monitor progress over time", "Tactical analysis of the opponents on video", "Often guided by a sports psychologist."],
-["Centering before a rugby kick involves…", "Slow, deep abdominal breaths to stay calm", "Shouting at team mates", "Tensing all muscles", "Watching the crowd", "It diverts attention from stress."]
+["Centering before a rugby kick involves…", "Slow, deep abdominal breaths to stay calm", "Shouting at team mates", "Tensing all muscles", "Watching the crowd", "It diverts attention from stress."],
+// graph and diagram questions (figures in zfigs.js)
+["The diagram shows Nideffer's attentional styles. Which example fits box X (narrow-external)?","A golfer focusing on the ball before a putt","A midfielder scanning the whole pitch","A coach planning tactics at half-time","A diver mentally rehearsing a dive","Narrow-external focus is on one external cue, such as the ball or a target. Scanning the pitch is broad-external, planning is broad-internal and rehearsal is narrow-internal."]
 ],
 e:[
 {"q": "A tennis player makes an error at a key moment in a match.\nAnalyse how thought stopping and positive self-talk could help the player.", "m": 3, "ao": "AO3 = 3", "ms": ["Thought stopping: the player recognises a negative thought and uses a trigger (e.g. 'stop') to block it (1)", "Positive self-talk replaces negative thoughts with positive statements, raising confidence (1)", "This reduces cognitive anxiety and refocuses attention on the next point, improving performance (1)"], "x": "Say how each technique works and its effect on performance."},

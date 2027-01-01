@@ -139,7 +139,9 @@ q:[
 ["How has the media affected football kick-off times?", "They are changed to suit TV schedules", "They are fixed by law", "They are always 3pm Saturday", "They are set by sponsors' staff", "TV money gives broadcasters influence."],
 ["What is globalisation in sport?", "Nations becoming more linked, e.g. global sponsors and foreign players", "Sport only played in one country", "Banning international events", "Amateur-only competition", "Communication and travel link nations."],
 ["Which is a negative of social media for performers?", "Inappropriate posts can lead to fines", "Direct contact with fans", "Building a personal brand", "Attracting sponsors", "The others are positives."],
-["How have amateur values survived in modern sport?", "Through fair play and sportsmanship", "By banning prize money", "By keeping out the working class", "By ending Lottery funding", "E.g. shaking hands and Fair Play awards."]
+["How have amateur values survived in modern sport?", "Through fair play and sportsmanship", "By banning prize money", "By keeping out the working class", "By ending Lottery funding", "E.g. shaking hands and Fair Play awards."],
+// graph and diagram questions (figures in zfigs.js)
+["The diagram shows the golden triangle. What goes at corner X?","Sponsorship (business)","Spectators","Governing bodies","The government","The golden triangle links sport, the media and sponsorship. Media coverage attracts sponsors, sponsors' money funds sport, and successful sport attracts more media."]
 ],
 e:[
 {"q": "Analyse how the Golden Triangle has increased the earnings of elite footballers since 1992.", "m": 3, "ao": "AO3 = 3", "ms": ["The media pay large sums for broadcasting rights, so clubs can pay much higher wages (1)", "TV exposure attracts sponsors to clubs and players, adding sponsorship income (1)", "Players become celebrities and brands, earning endorsement deals (1)", "Greater revenue increases transfer fees and player bargaining power (1)"], "x": "Max 3. Link each part of the triangle to the players' income."},

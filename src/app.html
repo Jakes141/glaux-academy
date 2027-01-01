@@ -528,6 +528,8 @@ select,input,textarea{border-radius:4px!important;background:var(--card)!importa
 .sec{background:transparent!important;border:0!important;border-left:6px solid var(--ac)!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;margin-top:0!important;padding:0 0 0 14px!important}
 .phead{border-left:0!important;padding-left:0!important;margin-top:30px!important}
 .phead h2{font-size:26px!important}
+
+.qfig{background:#141414;border-radius:8px;padding:12px 8px 4px;margin:4px 0 12px}.qfig svg{max-width:440px}
 </style>
 </head>
 <body>
@@ -684,12 +686,13 @@ function runChal(id){if(id==="sd")return suddenDeath();if(id==="clk")return beat
   const {c,s}=wcNow();if(s.done)return toast("Done this week. A new challenge starts on Monday");const k=c[0];
   if(k==="p1"||k==="p2"){PAPER=k[1];try{localStorage.setItem(KEY+"-paper",PAPER)}catch(e){}toast("Pick a Paper "+k[1]+" topic and do its quiz");return go("topics")}
   if(k==="ext")return exam(mixE(TOPICS,true),"Match day 8 or 15 marker");if(k==="sd")return suddenDeath();if(k==="clk")return beatClock();return quiz(mixQ(TOPICS,10),"Match day quiz")}
+const figH=(t,qi)=>{const f=typeof FIGS!=="undefined"&&FIGS[t.id+":"+qi];return f?`<div class="qfig">${f}</div>`:""};
 function mcq(t,qi){const [q,a,...rest]=t.q[qi],why=rest.pop();return {q,a,why,opts:shuffle([a,...rest])}}
 function suddenDeath(){const pane=shell("Sudden death"),g=G(),seen=new Set(),secs=new Set();let run=0;
   const next=()=>{let it,k=0;do{it=mixQ(TOPICS,1)[0];k++}while(seen.has(it.t.id+"-"+it.i)&&k<50);seen.add(it.t.id+"-"+it.i);return it};
   const draw=()=>{const {t,i:qi}=next(),{q,a,why,opts}=mcq(t,qi);secs.add(t.s);
     pane.innerHTML=`<section class="sdh"><div><small>Current run</small><div class="sdn">${run}</div></div><p>${g.pb.sd&&run>g.pb.sd?"New best! Keep going.":g.pb.sd?`${g.pb.sd-run+1} more to beat your best of ${g.pb.sd}.`:"Set your first best run."}<br>One wrong answer ends the run.</p></section>
-    <div class="panel"><p class="prog">${esc(t.t)} · Paper ${t.p}</p><div class="q">${esc(q)}</div><div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join("")}</div><div id="fb"></div></div>`;
+    <div class="panel"><p class="prog">${esc(t.t)} · Paper ${t.p}</p>${figH(t,qi)}<div class="q">${esc(q)}</div><div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join("")}</div><div id="fb"></div></div>`;
     pane.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=opts[b.dataset.k]===a;recQ(t,qi,ok);
       pane.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(opts[x.dataset.k]===a)x.classList.add("ok")});
       if(ok){run++;addXP(3,"Sudden death answers");if(run===10)chal("sd");if(run>=20)badge("survivor");save();
@@ -706,7 +709,7 @@ function beatClock(){const pane=shell("Beat the clock"),g=G(),secs=new Set();let
   const tick=()=>{const el=$("#clk");if(!el){clearInterval(tm);return}el.textContent=left();if(!left()){clearInterval(tm);fin()}};
   const draw=()=>{const {t,i:qi}=mixQ(TOPICS,1)[0],{q,a,opts}=mcq(t,qi);secs.add(t.s);
     pane.innerHTML=`<section class="sdh"><div><small>Seconds left</small><div class="sdn" id="clk">${left()}</div></div><p>Score: <b style="color:#fff;font-size:20px">${score}</b><br>Best: ${g.pb.clk}</p></section>
-    <div class="panel"><p class="prog">${esc(t.t)}</p><div class="q">${esc(q)}</div><div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join("")}</div></div>`;
+    <div class="panel"><p class="prog">${esc(t.t)}</p>${figH(t,qi)}<div class="q">${esc(q)}</div><div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join("")}</div></div>`;
     pane.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(!left())return;const ok=opts[b.dataset.k]===a;n++;recQ(t,qi,ok);
       pane.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(opts[x.dataset.k]===a)x.classList.add("ok")});
       if(ok){score++;addXP(2,"Beat the clock answers")}else b.classList.add("no");
@@ -932,7 +935,7 @@ function quiz(list,title,pane){
       $("#again").onclick=()=>title==="Rematch"?rematch():title?quiz(shuffle(list),title):quiz(pickQ(list[0].t),null,pane);if(title==="Rematch")$("#again").textContent="Next Rematch";$("#hm").onclick=home;
       if($("#snd"))$("#snd").onclick=()=>sendTeacher(title||list[0].t.t,score+"/"+list.length,"Quiz");return}
     const {t,i:qi}=list[i],[q,a,...rest]=t.q[qi],why=rest.pop(),opts=shuffle([a,...rest]);
-    pane.innerHTML=`<div class="panel"><div class="qseg">${list.map((_,k)=>`<i class="${k<i?"d":k===i?"c":""}"></i>`).join("")}</div><p class="prog">Question ${i+1} of ${list.length}${title?" · "+esc(t.t):""} · Score ${score}</p><div class="q">${esc(q)}</div>
+    pane.innerHTML=`<div class="panel"><div class="qseg">${list.map((_,k)=>`<i class="${k<i?"d":k===i?"c":""}"></i>`).join("")}</div><p class="prog">Question ${i+1} of ${list.length}${title?" · "+esc(t.t):""} · Score ${score}</p>${figH(t,qi)}<div class="q">${esc(q)}</div>
     <div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o)}</button>`).join("")}</div><div id="fb"></div></div>`;
     pane.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
       const ok=opts[b.dataset.k]===a;if(ok){score++;addXP(2,"Correct answers")}
